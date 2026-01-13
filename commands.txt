@@ -1,0 +1,7 @@
+
+git init
+git add README.md
+git commit -m "first commit"
+C
+git remote add origin https://github.com/Naveed-islam-007/g3-architects.git
+git push -u origin main
